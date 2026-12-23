@@ -44,7 +44,7 @@ kit/montar.py      plan + photos, video clips, and voice recordings → vertical
 kit/gancho.py      3-second test
 kit/juri.py        three reviewers, up to 4 rounds
 kit/comum.py       ffmpeg, JSON, and AI calls through your subscription
-skill/estilo-viral/SKILL.md   step-by-step instructions for Codex or Claude Code
+skill/arckhe-estilo-viral/SKILL.md   step-by-step instructions for Codex or Claude Code
 exemplo/           the complete example, with the comparison, rationales, rules, plan, votes, and assembly script
 tests/             tests that don’t use your quota
 trabalho/          your videos (outside git)
@@ -54,7 +54,7 @@ trabalho/          your videos (outside git)
 
 ### Step 1: download and test ⚙️
 ```bash
-git clone https://github.com/inematds/estilo-viral && cd estilo-viral
+git clone https://github.com/linnoff88-dev/arckhe-estilo-viral && cd estilo-viral
 python3 -m unittest
 ```
 Check that the last line is `OK`.

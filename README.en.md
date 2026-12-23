@@ -1,10 +1,10 @@
 # Estilo Viral: Copy the why, not the look
 
-[![Estilo Viral](guia/assets/banner-en.jpg)](https://inematds.github.io/estilo-viral/guia/en/)
+[![Estilo Viral](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 User guide: **https://inematds.github.io/estilo-viral/guia/en/** · 🛠️ [Build from scratch (PLAYBOOK)](PLAYBOOK.en.md)
+📖 User guide: **https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/en/** · 🛠️ [Build from scratch (PLAYBOOK)](PLAYBOOK.en.md)
 
 ## What it is
 
@@ -17,7 +17,7 @@ the first 3 seconds, and three reviewers watch the whole video. You need Python,
 ## Start by asking the AI
 
 ```
-Read the repository at https://github.com/inematds/estilo-viral, including the README and the skill in skill/estilo-viral/SKILL.md.
+Read the repository at https://github.com/linnoff88-dev/arckhe-estilo-viral, including the README and the skill in skill/arckhe-estilo-viral/SKILL.md.
 Explain in plain language what it does and what it doesn't promise. Wait for my approval before installing or changing anything.
 Once I approve, download the kit, run the tests, create the deram-certo and falharam folders, and guide me step by step.
 The kit's responses are in Portuguese. Translate them into English for me.
@@ -39,13 +39,13 @@ Copy the reasoning and structure. Never copy someone else's scene, brand, or fac
 The kit prints its output in Portuguese.
 
 ```bash
-git clone https://github.com/inematds/estilo-viral && cd estilo-viral
+git clone https://github.com/linnoff88-dev/arckhe-estilo-viral && cd estilo-viral
 python3 -m unittest        # tests with synthetic video; the AI is simulated and uses no quota
 python3 -m kit pronto      # checks Python, FFmpeg, and whether your AI tools respond (1 short question each)
 python3 -m kit --help
 ```
 
-For Claude Code, copy `skill/estilo-viral/` into the project's `.claude/skills/` directory. For Codex, copy it into `~/.agents/skills/`.
+For Claude Code, copy `skill/arckhe-estilo-viral/` into the project's `.claude/skills/` directory. For Codex, copy it into `~/.agents/skills/`.
 Run the commands from the root of this repository.
 
 ## The process, from start to finish
@@ -74,7 +74,7 @@ Exit codes: `0` approved · `1` rejected · `2` the AI did not respond (does not
 
 ## The example (measured on December 23, 2026)
 
-- **Sample.** 42 Shorts from the INEMA FTD channel that had been live for 4 days or more. The 10 most viewed (59 to 1,006 views) were compared with the 10 least viewed (0 to 8). **None of the 13 metrics distinguished the groups** ([table](exemplo/comparacao.md)). The most-viewed Shorts had 9.7 visual changes per minute, and the least-viewed had 12.9. It's a small sample from one channel, enough to illustrate the method.
+- **Sample.** 42 Shorts from the ARCKHÉ AI FTD channel that had been live for 4 days or more. The 10 most viewed (59 to 1,006 views) were compared with the 10 least viewed (0 to 8). **None of the 13 metrics distinguished the groups** ([table](exemplo/comparacao.md)). The most-viewed Shorts had 9.7 visual changes per minute, and the least-viewed had 12.9. It's a small sample from one channel, enough to illustrate the method.
 - **Style.** The style of the most-viewed Short in the sample, captured in [11 frames with explanations](exemplo/porques.json) and [8 rules](exemplo/regras.json).
 - **New video in that style.** The [script](exemplo/roteiro.txt), [plan](exemplo/plano.json), and [result](guia/assets/exemplo.mp4). The `exemplo/montar.py` script assembled the video using Codex images and locally generated voice audio.
 - **First 3 seconds.** In fresh conversations, Codex and Claude understood what the video was about in all four versions ([responses](exemplo/revisao/)).
@@ -83,9 +83,9 @@ Exit codes: `0` approved · `1` rejected · `2` the AI did not respond (does not
 
 ## Kits that work well together
 
-[Estilo em Skill](https://github.com/inematds/estilo-em-skill) (illustrated video in a consistent style) ·
-[Teste dos 3 Segundos](https://github.com/inematds/teste-3-segundos) (would a stranger understand your cover, page, or text?) ·
-[Editor de Reels](https://github.com/inematds/editor-de-reels) (clean up and finish your recording) ·
-[Claude edita seu vídeo](https://github.com/inematds/claude-edita-seu-video) (edit recorded video).
+[Estilo em Skill](https://github.com/linnoff88-dev/estilo-em-skill) (illustrated video in a consistent style) ·
+[Teste dos 3 Segundos](https://github.com/linnoff88-dev/teste-3-segundos) (would a stranger understand your cover, page, or text?) ·
+[Editor de Reels](https://github.com/linnoff88-dev/editor-de-reels) (clean up and finish your recording) ·
+[Claude edita seu vídeo](https://github.com/linnoff88-dev/claude-edita-seu-video) (edit recorded video).
 
-Free at [INEMA.CLUB](https://inema.club). MIT license.
+Free at [ARCKHÉ AI](https://arckhe). MIT license.

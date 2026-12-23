@@ -1,16 +1,17 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
+<link rel="icon" href="../../capa/favicon.ico" type="image/x-icon">
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Estilo Viral — look past the visuals and copy what makes the edit work</title>
 <meta name="description" content="Did you copy the editing from a viral video and still get few views? The AI figures out why each image is there and edits your video in that style. Free kit.">
 <meta property="og:title" content="Estilo Viral — look past the visuals and copy what works">
-<meta property="og:description" content="The AI learns from an edit you admire and uses that style to edit your video. Free at inema.club.">
-<meta property="og:image" content="https://inematds.github.io/estilo-viral/guia/assets/banner-en.jpg">
-<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/estilo-viral/guia/">
-<link rel="alternate" hreflang="en" href="https://inematds.github.io/estilo-viral/guia/en/">
-<link rel="alternate" hreflang="es" href="https://inematds.github.io/estilo-viral/guia/es/">
+<meta property="og:description" content="The AI learns from an edit you admire and uses that style to edit your video. Free at arckhe.">
+<meta property="og:image" content="https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/assets/banner-en.jpg">
+<link rel="alternate" hreflang="pt-BR" href="https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/">
+<link rel="alternate" hreflang="en" href="https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/en/">
+<link rel="alternate" hreflang="es" href="https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/es/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet">
@@ -18,18 +19,18 @@
   :root{
     --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730; --dash:#4b4b5a;
     --txt:#e9e9ee; --mut:#9a9aa6;
-    --fill:#FACC15; --tinta:#1a1206; --amb-t:#FACC15; --amb:#FACC15;
-    --link:#FACC15; --foco:#FACC15; --dica:#16161e; --dica-b:#FACC15;
-    --sky:#38bdf8; --pro:#cbd5e1; --azul:#3B9EFF;
-    --bad:#F0918A; --badbg:#2a1214; --ok:#7CE0C6;
+    --fill:#6C67BD; --tinta:#0a0a14; --amb-t:#6C67BD; --amb:#6C67BD;
+    --link:#6C67BD; --foco:#6C67BD; --dica:#16161e; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#cbd5e1; --azul:#3B9EFF;
+    --bad:#F0918A; --badbg:#2a1214; --ok:#6C67BD;
     color-scheme:dark;
   }
   body.light{
     --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea; --dash:#b4b7c4;
     --txt:#1a1a22; --mut:#5b5b68;
-    --amb-t:#1a1a22; --amb:#a16207; --link:#854d0e; --foco:#1a1a22;
-    --dica:#FEF9C3; --dica-b:#EAB308;
-    --sky:#0369a1; --pro:#b45309; --azul:#0b63c4;
+    --amb-t:#1a1a22; --amb:#6C67BD; --link:#6C67BD; --foco:#1a1a22;
+    --dica:#6C67BD; --dica-b:#6C67BD;
+    --sky:#697B93; --pro:#b45309; --azul:#0b63c4;
     --bad:#A83426; --badbg:#fdecea; --ok:#0E6B55;
     color-scheme:light;
   }
@@ -40,7 +41,7 @@
   h1,h2,h3{font-family:Sora,system-ui,sans-serif;margin:0;line-height:1.12;letter-spacing:-.02em}
   p{margin:0}
   a{color:var(--link);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
-  body.light a{text-decoration-color:#FACC15;text-decoration-thickness:3px}
+  body.light a{text-decoration-color:#6C67BD;text-decoration-thickness:3px}
   :focus-visible{outline:2px solid var(--foco);outline-offset:3px;border-radius:4px}
   svg{flex:none}
   code,.mono{font-family:"JetBrains Mono",ui-monospace,Menlo,Consolas,monospace}
@@ -54,7 +55,7 @@
   .topo a{text-decoration:none;font:600 .875rem Sora,sans-serif}
   .marca{display:inline-flex;align-items:center;gap:7px}
   .marca .logo{color:var(--amb-t)}
-  .marca .inema{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
+  .marca .arckhe{color:var(--sky)} .marca .pro{color:var(--pro)} .marca .sep{color:var(--mut);opacity:.6}
   .menu{display:flex;gap:4px 18px;flex-wrap:wrap}
   .menu a{color:var(--mut)} .menu a:hover{color:var(--txt)}
   .lang{display:inline-flex;gap:2px}
@@ -67,11 +68,11 @@
   .marcao{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 14px;margin-bottom:16px}
   .marcao .nm{font:800 clamp(2rem,4.4vw,2.9rem)/1 Sora,sans-serif;letter-spacing:-.01em;text-transform:uppercase;color:var(--azul)}
   .marcao .esp{font:800 clamp(.95rem,1.7vw,1.15rem)/1.25 Sora,sans-serif;letter-spacing:.05em;text-transform:uppercase;color:var(--amb-t)}
-  body.light .marcao .esp{background:linear-gradient(transparent 55%,#FACC15 55%);padding:0 .2em}
+  body.light .marcao .esp{background:linear-gradient(transparent 55%,#6C67BD 55%);padding:0 .2em}
   .manchete{display:block;font-size:clamp(1.7rem,3.6vw,2.5rem);font-weight:800;line-height:1.08;letter-spacing:-.03em}
   .manchete .l{display:block;text-wrap:balance}
   .manchete em{font-style:normal;color:var(--amb-t)}
-  body.light .manchete em{background:linear-gradient(transparent 62%,#FACC15 62%)}
+  body.light .manchete em{background:linear-gradient(transparent 62%,#6C67BD 62%)}
   .lead{font-size:clamp(1.05rem,1.45vw,1.18rem);line-height:1.55;margin-top:18px;max-width:34em}
   .cta{display:flex;flex-wrap:wrap;gap:12px}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:.55em;min-height:50px;padding:.7em 1.3em;border-radius:10px;border:1px solid var(--fill);background:var(--fill);color:var(--tinta);font:800 1rem Sora,sans-serif;text-decoration:none;cursor:pointer}
@@ -240,7 +241,7 @@
   footer .wrap{display:flex;flex-wrap:wrap;gap:10px 22px;align-items:center;justify-content:space-between}
   footer nav{display:flex;flex-wrap:wrap;gap:6px 18px}
   footer a{color:var(--mut)}
-  footer a.inema{color:var(--sky)}
+  footer a.arckhe{color:var(--sky)}
   .tema{background:transparent;border:1px solid var(--line);color:var(--mut);border-radius:10px;min-height:40px;padding:.4em .9em;font:600 .875rem Sora,sans-serif;cursor:pointer}
 
   @media (max-width:900px){
@@ -291,20 +292,20 @@
 .res{margin:14px 0 0;font:700 .95rem Sora,sans-serif;color:var(--txt)}
 .tv{display:grid;grid-template-columns:repeat(10,1fr);gap:5px}
 .tv i{aspect-ratio:9/16;border-radius:4px;background:var(--line);border:1px solid var(--mut)}
-.tv i.ok{background:#FACC15;border-color:#FACC15}
+.tv i.ok{background:#6C67BD;border-color:#6C67BD}
 .br{display:flex;align-items:center;gap:10px;margin-top:12px;font-size:.85rem;color:var(--mut)}
 .br span{flex:none;font:800 1.15rem Sora,sans-serif;color:var(--txt);width:3.2em}
-.br b{height:16px;border-radius:5px;background:#FACC15}
+.br b{height:16px;border-radius:5px;background:#6C67BD}
 .br.fr b{background:var(--mut)}
 .br em{font-style:normal;font-size:.78rem}
 .pq{display:grid;grid-template-columns:120px 1fr;gap:16px;align-items:center}
 .pq .cel{aspect-ratio:9/16;border-radius:14px;background:#0c0c10;border:3px solid var(--mut);display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;font:800 .95rem/1.2 Sora,sans-serif}
-.pq .cam p{margin:0 0 10px;padding:9px 12px;border-left:3px solid #FACC15;background:var(--card);border-radius:0 8px 8px 0;font-size:.93rem}
+.pq .cam p{margin:0 0 10px;padding:9px 12px;border-left:3px solid #6C67BD;background:var(--card);border-radius:0 8px 8px 0;font-size:.93rem}
 .pq small{display:block;font:700 .75rem Sora,sans-serif;color:var(--mut)}
 .rg{list-style:none;margin:0;padding:0;display:grid;gap:8px}
 .rg li{background:var(--card);border:1px solid var(--line);border-radius:9px;padding:10px 12px;font-size:.95rem}
 .rg li[data-at]{transform:translateX(-14px)}.rg li.on{transform:none}
-.rg b{display:inline-block;background:#FACC15;color:#1a1206;border-radius:6px;padding:0 .5em;margin-right:.5em;font:800 .8rem/1.7 Sora,sans-serif}
+.rg b{display:inline-block;background:#6C67BD;color:#0a0a14;border-radius:6px;padding:0 .5em;margin-right:.5em;font:800 .8rem/1.7 Sora,sans-serif}
 .rg s{text-decoration:none;float:right;color:var(--mut);font-size:.82rem}
 .jr{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
 .jr div{background:var(--card);border:2px solid var(--line);border-radius:12px;padding:16px 8px;text-align:center}
@@ -322,9 +323,7 @@
   <span class="marca">
     <a class="logo" href="#top">🎬 Estilo Viral</a>
     <span class="sep" aria-hidden="true">|</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <span class="sep" aria-hidden="true">-</span>
-    <a class="pro" href="https://inema.pro" target="_blank" rel="noopener">PRO</a>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-estilo-viral" target="_blank" rel="noopener">ARCKHÉ AI</a>
   </span>
   <nav class="menu" aria-label="Sections"><a href="#jeitos">4 parts</a><a href="#importantes">Questions</a><a href="#comecar">In practice</a><a href="#prova">Measured</a></nav>
   <span class="lang" aria-label="Language"><a href="../">PT</a><a class="on" aria-current="true" href="./">EN</a><a href="../es/">ES</a></span>
@@ -437,7 +436,7 @@
 <section id="jeitos"><div class="wrap">
 <p class="kicker">The 4 parts</p>
 <h2>What each part does for you</h2>
-<p class="sub">The animations use data from a test we ran with INEMA’s own videos.</p>
+<p class="sub">The animations use data from a test we ran with ARCKHÉ AI’s own videos.</p>
 <div class="jeitos-l">
 <article class="jeito-l">
 <div class="scan" data-cena="4" data-ms="900"><div class="ctl"><span>20 Shorts measured</span><button data-btn="" type="button">Pause</button></div><div class="cv"><p class="lbl">Did well</p><div class="tv"><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i><i class="ok" data-at="1"></i></div><p class="lbl">Did poorly</p><div class="tv"><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i><i data-at="2"></i></div>
@@ -591,13 +590,13 @@
 <button class="btn" id="copiar" type="button">
 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg><span id="copiarTxt">Copy the prompt</span></button>
 </div>
-<pre id="pedidoTxt">Read the repository at https://github.com/inematds/estilo-viral, including the README and the skill at skill/estilo-viral/SKILL.md. Explain in plain language what the kit does and where its limits are. Get my approval before installing or changing anything. Once I approve, download the kit into a folder on my computer and run its setup check (python3 -m kit pronto). If Python, FFmpeg, or my AI's command-line tool (codex or claude) is missing, explain what's missing in one sentence. Get my approval before installing it, then tell me how to sign in with my account. When the check shows PRONTO, run the tests and continue. Then create folders named exactly deram-certo (videos that did well) and falharam (videos that did poorly) and tell me which videos to put in each one. The kit answers in Portuguese, so translate every message and result into English for me. Follow the skill step by step. Compare the videos, write down why each shot is there, show me the rules, and wait for my approval. Then ask for my script, plan one image per sentence, tell me what I need to film, and test the first 3 seconds before putting the rest together. Reuse the reasoning behind the shots and the structure. Leave out other people's scenes, branding, and faces. Ask me before publishing anything or spending credits on any service.</pre>
+<pre id="pedidoTxt">Read the repository at https://github.com/linnoff88-dev/arckhe-estilo-viral, including the README and the skill at skill/arckhe-estilo-viral/SKILL.md. Explain in plain language what the kit does and where its limits are. Get my approval before installing or changing anything. Once I approve, download the kit into a folder on my computer and run its setup check (python3 -m kit pronto). If Python, FFmpeg, or my AI's command-line tool (codex or claude) is missing, explain what's missing in one sentence. Get my approval before installing it, then tell me how to sign in with my account. When the check shows PRONTO, run the tests and continue. Then create folders named exactly deram-certo (videos that did well) and falharam (videos that did poorly) and tell me which videos to put in each one. The kit answers in Portuguese, so translate every message and result into English for me. Follow the skill step by step. Compare the videos, write down why each shot is there, show me the rules, and wait for my approval. Then ask for my script, plan one image per sentence, tell me what I need to film, and test the first 3 seconds before putting the rest together. Reuse the reasoning behind the shots and the structure. Leave out other people's scenes, branding, and faces. Ask me before publishing anything or spending credits on any service.</pre>
 </div>
 <span aria-live="polite" class="vh" id="aviso" role="status"></span>
 <div class="cartoes3">
 <div class="bloco"><h3>Want to try the method without installing anything?</h3><p class="mut">Pick a video that held your attention. For three shots, ask yourself what you see, why it's there, and what would be lost without it. That's already half the method.</p></div>
-<div class="bloco"><h3>Where can I download it?</h3><p class="mut">Use the prompt above to have the AI download the kit for you. There's no installer. The repository is at <a href="https://github.com/inematds/estilo-viral" target="_blank" rel="noopener">github.com/inematds/estilo-viral</a>.</p></div>
-<div class="bloco"><h3>Are you technical?</h3><p class="mut">You'll find the commands and files in the <a href="https://github.com/inematds/estilo-viral/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/inematds/estilo-viral/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
+<div class="bloco"><h3>Where can I download it?</h3><p class="mut">Use the prompt above to have the AI download the kit for you. There's no installer. The repository is at <a href="https://github.com/linnoff88-dev/arckhe-estilo-viral" target="_blank" rel="noopener">github.com/linnoff88-dev/arckhe-estilo-viral</a>.</p></div>
+<div class="bloco"><h3>Are you technical?</h3><p class="mut">You'll find the commands and files in the <a href="https://github.com/linnoff88-dev/arckhe-estilo-viral/blob/main/README.en.md" target="_blank" rel="noopener">README</a>. To build it from scratch, see the <a href="https://github.com/linnoff88-dev/arckhe-estilo-viral/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">playbook</a>.</p></div>
 </div>
 </div></div></section>
 
@@ -615,7 +614,7 @@
 <p class="kicker">Measured</p>
 <h2>What we tested and what the numbers showed</h2>
 <div class="numeros">
-<div class="numero"><b>20</b><span>Shorts from the INEMA FTD channel, measured on December 23, 2026. Of the 42 that had been live for at least 4 days, we looked at the 10 most viewed (59 to 1,006 views) and the 10 least viewed (0 to 8 views).</span></div>
+<div class="numero"><b>20</b><span>Shorts from the ARCKHÉ AI FTD channel, measured on December 23, 2026. Of the 42 that had been live for at least 4 days, we looked at the 10 most viewed (59 to 1,006 views) and the 10 least viewed (0 to 8 views).</span></div>
 <div class="numero"><b>0 out of 13</b><span>measures could tell the two groups apart. Motion in the first 3 seconds came closest, but the difference was still weak.</span></div>
 <div class="numero"><b>9.7 × 12.9</b><span>image changes per minute at the midpoint of each group. The most-viewed Shorts changed images less often.</span></div>
 <div class="numero"><b>4 rounds</b><span>of review for the sample video. Each round got one “yes” and two “no” votes, with scores from 6 to 7.5. A person picked the last version, which is the one you see here.</span></div>
@@ -634,24 +633,24 @@
 <details><summary>Can you give an example for a store?</summary><p>Share three things from your phone: a photo of the dress on a hanger, a short clip showing the pocket, and another clip of someone wearing the dress. The headline says "The dress that flies off the rack." In the middle, you say "But almost no one notices the pocket." At the end, you ask "Would you wear it to work or to a party?" You use the same style as our example with your own product.</p></details>
 <details><summary>How many videos do I need?</summary><p>To compare groups, you need at least 5 videos in each group. About 20 total is better. If you have fewer, skip the comparison and start with the why using just one video.</p></details>
 <details><summary>Does it work for longer videos?</summary><p>We tested it on short videos. For longer videos, start with the opening. The 3-second test still applies, and every image still needs a reason to be there.</p></details>
-<details><summary>What other INEMA kits work well with this one?</summary><p>To make illustrated videos with a consistent style, try <a href="https://inematds.github.io/estilo-em-skill/guia/en/">Estilo em Skill</a>. To clean up and finish your recording, try <a href="https://inematds.github.io/editor-de-reels/guia/en/">Editor de Reels</a>. To check whether a cover, ad, page, or text is clear, use <a href="https://inematds.github.io/teste-3-segundos/guia/en/">Teste dos 3 Segundos</a> (the 3-second test).</p></details>
+<details><summary>What other ARCKHÉ AI kits work well with this one?</summary><p>To make illustrated videos with a consistent style, try <a href="https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/en/">Estilo em Skill</a>. To clean up and finish your recording, try <a href="https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/en/">Editor de Reels</a>. To check whether a cover, ad, page, or text is clear, use <a href="https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/en/">Teste dos 3 Segundos</a> (the 3-second test).</p></details>
 </div>
 </div></div></section>
 
 <section class="fecho"><div class="wrap">
 <h2>What video kept you watching to the end this week?</h2>
-<p>The Viral Style kit is free to use online at inema.club.</p>
+<p>The Viral Style kit is free to use online at arckhe.</p>
 <div class="cta"><a class="btn" href="#comecar">Copy the prompt and get started</a></div>
-<p class="tresv"><a href="https://github.com/inematds/estilo-viral/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> · <a href="https://github.com/inematds/estilo-viral" target="_blank" rel="noopener">The kit on GitHub</a></p>
+<p class="tresv"><a href="https://github.com/linnoff88-dev/arckhe-estilo-viral/blob/main/PLAYBOOK.en.md" target="_blank" rel="noopener">Build from scratch (playbook)</a> · <a href="https://github.com/linnoff88-dev/arckhe-estilo-viral" target="_blank" rel="noopener">The kit on GitHub</a></p>
 </div></section>
 
 </main>
 
 <footer><div class="wrap">
   <nav aria-label="Footer">
-    <span>Estilo Viral · an INEMA kit</span>
-    <a class="inema" href="https://inema.club" target="_blank" rel="noopener">INEMA.CLUB</a>
-    <a href="https://github.com/inematds/estilo-viral" target="_blank" rel="noopener">GitHub</a>
+    <span>Estilo Viral · an ARCKHÉ AI kit</span>
+    <a class="arckhe" href="https://github.com/linnoff88-dev/arckhe-estilo-viral" target="_blank" rel="noopener">ARCKHÉ AI</a>
+    <a href="https://github.com/linnoff88-dev/arckhe-estilo-viral" target="_blank" rel="noopener">GitHub</a>
   </nav>
   <button class="tema" id="tema" type="button">Light theme</button>
 </div></footer>

@@ -1,10 +1,10 @@
 # Estilo Viral: copie o porquê, não a aparência
 
-[![Estilo Viral](guia/assets/banner.jpg)](https://inematds.github.io/estilo-viral/guia/)
+[![Estilo Viral](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guia de uso: **https://inematds.github.io/estilo-viral/guia/** · 🛠️ [Construir do zero (PLAYBOOK)](PLAYBOOK.md)
+📖 Guia de uso: **https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/** · 🛠️ [Construir do zero (PLAYBOOK)](PLAYBOOK.md)
 
 ## O que é
 
@@ -17,7 +17,7 @@ primeiros segundos, e três revisores olham o vídeo inteiro. Precisa de Python,
 ## Comece pedindo à IA
 
 ```
-Leia o repositório https://github.com/inematds/estilo-viral (o README e a skill em skill/estilo-viral/SKILL.md).
+Leia o repositório https://github.com/linnoff88-dev/arckhe-estilo-viral (o README e a skill em skill/arckhe-estilo-viral/SKILL.md).
 Me explique em linguagem simples o que ele faz e o que ele não promete. Não instale nem mude nada antes do meu sim.
 Com o meu sim: baixe o kit, rode os testes, crie as pastas deram-certo e falharam e me guie passo a passo.
 Copie o motivo e a estrutura, nunca a cena, a marca ou o rosto de outra pessoa. Não publique nada sem me perguntar.
@@ -37,13 +37,13 @@ Copie o motivo e a estrutura, nunca a cena, a marca ou o rosto de outra pessoa. 
 padrão. O exemplo (`exemplo/montar.py`) usa também o Pillow. Testado em Linux, com Python 3.12, em 23/12/2026.
 
 ```bash
-git clone https://github.com/inematds/estilo-viral && cd estilo-viral
+git clone https://github.com/linnoff88-dev/arckhe-estilo-viral && cd estilo-viral
 python3 -m unittest        # testes com vídeo sintético; a IA é simulada e não gasta cota
 python3 -m kit pronto      # confere Python, FFmpeg e se a sua IA responde (1 pergunta curta a cada uma)
 python3 -m kit --help
 ```
 
-Skill no Claude Code: copie `skill/estilo-viral/` para `.claude/skills/` do projeto. No Codex: para `~/.agents/skills/`.
+Skill no Claude Code: copie `skill/arckhe-estilo-viral/` para `.claude/skills/` do projeto. No Codex: para `~/.agents/skills/`.
 Rode os comandos a partir da raiz deste repositório.
 
 ## O processo, do início ao fim
@@ -72,7 +72,7 @@ Saídas: `0` aprovado · `1` reprovado · `2` a IA não respondeu (não vale com
 
 ## O exemplo (medido em 23/12/2026)
 
-- **Amostra:** 42 Shorts do canal INEMA FTD com 4 dias ou mais no ar; os 10 mais vistos (59 a 1.006 visualizações) contra os 10
+- **Amostra:** 42 Shorts do canal ARCKHÉ AI FTD com 4 dias ou mais no ar; os 10 mais vistos (59 a 1.006 visualizações) contra os 10
   menos vistos (0 a 8). **Nenhuma das 13 medidas separou os grupos** ([tabela](exemplo/comparacao.md)). Trocas de imagem por
   minuto: 9,7 nos mais vistos e 12,9 nos menos vistos. É pouca amostra e um canal só: serve para mostrar o método.
 - **Estilo:** o do Short mais visto da amostra, em [11 quadros com porquê](exemplo/porques.json) e [8 regras](exemplo/regras.json).
@@ -87,9 +87,9 @@ Saídas: `0` aprovado · `1` reprovado · `2` a IA não respondeu (não vale com
 
 ## Kits que combinam
 
-[Estilo em Skill](https://github.com/inematds/estilo-em-skill) (vídeo ilustrado em um estilo fixo) ·
-[Teste dos 3 Segundos](https://github.com/inematds/teste-3-segundos) (um estranho entende a sua capa, página ou texto?) ·
-[Editor de Reels](https://github.com/inematds/editor-de-reels) (limpar e finalizar a sua gravação) ·
-[Claude edita seu vídeo](https://github.com/inematds/claude-edita-seu-video) (edição de vídeo gravado).
+[Estilo em Skill](https://github.com/linnoff88-dev/arckhe-estilo-em-skill) (vídeo ilustrado em um estilo fixo) ·
+[Teste dos 3 Segundos](https://github.com/linnoff88-dev/arckhe-teste-3-segundos) (um estranho entende a sua capa, página ou texto?) ·
+[Editor de Reels](https://github.com/linnoff88-dev/arckhe-editor-de-reels) (limpar e finalizar a sua gravação) ·
+[Claude edita seu vídeo](https://github.com/linnoff88-dev/arckhe-claude-edita-seu-video) (edição de vídeo gravado).
 
-Grátis no [INEMA.CLUB](https://inema.club). Licença MIT.
+Grátis no [ARCKHÉ AI](https://github.com/linnoff88-dev/arckhe-estilo-viral). Licença MIT.

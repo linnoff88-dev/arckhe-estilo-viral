@@ -1,10 +1,10 @@
 # Estilo Viral: copia el porqué, no la apariencia
 
-[![Estilo Viral](guia/assets/banner-es.jpg)](https://inematds.github.io/estilo-viral/guia/es/)
+[![Estilo Viral](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-📖 Guía de uso: **https://inematds.github.io/estilo-viral/guia/es/** · 🛠️ [Construir desde cero (PLAYBOOK)](PLAYBOOK.es.md)
+📖 Guía de uso: **https://linnoff88-dev.github.io/arckhe-estilo-viral/guia/es/** · 🛠️ [Construir desde cero (PLAYBOOK)](PLAYBOOK.es.md)
 
 ## Qué es
 
@@ -17,7 +17,7 @@ primeros segundos y tres revisores ven el video completo. Necesitas Python, FFmp
 ## Empieza por pedirle esto a la IA
 
 ```
-Lee el repositorio https://github.com/inematds/estilo-viral (el README y la skill en skill/estilo-viral/SKILL.md).
+Lee el repositorio https://github.com/linnoff88-dev/arckhe-estilo-viral (el README y la skill en skill/arckhe-estilo-viral/SKILL.md).
 Explícame en lenguaje sencillo qué hace y qué no promete. No instales ni cambies nada hasta que te dé el sí.
 Cuando te dé el sí, descarga el kit, ejecuta las pruebas, crea las carpetas deram-certo y falharam y guíame paso a paso.
 Las respuestas del kit están en portugués. Tradúcemelas al español.
@@ -38,13 +38,13 @@ Copia el motivo y la estructura. Nunca copies la escena, la marca ni el rostro d
 estándar. El ejemplo (`exemplo/montar.py`) también usa Pillow. Se probó en Linux con Python 3.12 el 23/12/2026.
 
 ```bash
-git clone https://github.com/inematds/estilo-viral && cd estilo-viral
+git clone https://github.com/linnoff88-dev/arckhe-estilo-viral && cd estilo-viral
 python3 -m unittest        # pruebas con video sintético, con una IA simulada que no consume cuota
 python3 -m kit pronto      # verifica Python, FFmpeg y si tu IA responde (1 pregunta corta a cada una)
 python3 -m kit --help
 ```
 
-Para usar la skill en Claude Code, copia `skill/estilo-viral/` a `.claude/skills/` del proyecto. En Codex, cópiala a `~/.agents/skills/`.
+Para usar la skill en Claude Code, copia `skill/arckhe-estilo-viral/` a `.claude/skills/` del proyecto. En Codex, cópiala a `~/.agents/skills/`.
 Ejecuta los comandos desde la raíz de este repositorio. Las salidas del kit están en portugués.
 
 ## El proceso, de principio a fin
@@ -75,7 +75,7 @@ Códigos de salida: `0` aprobado · `1` reprobado · `2` la IA no respondió (no
 
 ## El ejemplo (medido el 23/12/2026)
 
-- **Muestra.** Se analizaron 42 Shorts del canal INEMA FTD que llevaban 4 días o más publicados. Se compararon los 10 más vistos (de 59 a 1.006 visualizaciones) con los 10
+- **Muestra.** Se analizaron 42 Shorts del canal ARCKHÉ AI FTD que llevaban 4 días o más publicados. Se compararon los 10 más vistos (de 59 a 1.006 visualizaciones) con los 10
   menos vistos (de 0 a 8). **Ninguna de las 13 medidas distinguió los grupos** ([tabla](exemplo/comparacao.md)). Hubo 9,7 cambios de imagen por
   minuto en los más vistos y 12,9 en los menos vistos. La muestra es pequeña y de un solo canal. Sirve para mostrar el método.
 - **Estilo.** El del Short más visto de la muestra, documentado en [11 fotogramas con su porqué](exemplo/porques.json) y [8 reglas](exemplo/regras.json).
@@ -90,9 +90,9 @@ Códigos de salida: `0` aprobado · `1` reprobado · `2` la IA no respondió (no
 
 ## Kits que se complementan
 
-[Estilo em Skill](https://github.com/inematds/estilo-em-skill) (video ilustrado con un estilo fijo) ·
-[Teste dos 3 Segundos](https://github.com/inematds/teste-3-segundos) (¿un extraño entiende tu portada, página o texto?) ·
-[Editor de Reels](https://github.com/inematds/editor-de-reels) (limpiar y finalizar tu grabación) ·
-[Claude edita seu vídeo](https://github.com/inematds/claude-edita-seu-video) (edición de video grabado).
+[Estilo em Skill](https://github.com/linnoff88-dev/estilo-em-skill) (video ilustrado con un estilo fijo) ·
+[Teste dos 3 Segundos](https://github.com/linnoff88-dev/teste-3-segundos) (¿un extraño entiende tu portada, página o texto?) ·
+[Editor de Reels](https://github.com/linnoff88-dev/editor-de-reels) (limpiar y finalizar tu grabación) ·
+[Claude edita seu vídeo](https://github.com/linnoff88-dev/claude-edita-seu-video) (edición de video grabado).
 
-Gratis en [INEMA.CLUB](https://inema.club). Licencia MIT.
+Gratis en [ARCKHÉ AI](https://arckhe). Licencia MIT.

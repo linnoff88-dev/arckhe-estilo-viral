@@ -40,7 +40,7 @@ kit/montar.py      plan + fotos, videos y voz → video vertical
 kit/gancho.py      prueba de los 3 segundos
 kit/juri.py        tres revisores, con un máximo de 4 rondas
 kit/comum.py       ffmpeg, JSON y las consultas a la IA mediante la suscripción
-skill/estilo-viral/SKILL.md   instrucciones paso a paso para Codex o Claude Code
+skill/arckhe-estilo-viral/SKILL.md   instrucciones paso a paso para Codex o Claude Code
 exemplo/           el caso completo con comparación, porqués, reglas, plan, votos y código de montaje
 tests/             pruebas que puedes ejecutar sin consumir tu cuota
 trabalho/          tus videos (fuera de git)
@@ -50,7 +50,7 @@ trabalho/          tus videos (fuera de git)
 
 ### Paso 1: descargar y probar ⚙️
 ```bash
-git clone https://github.com/inematds/estilo-viral && cd estilo-viral
+git clone https://github.com/linnoff88-dev/arckhe-estilo-viral && cd estilo-viral
 python3 -m unittest
 ```
 La última línea debe decir `OK` (correcto).
